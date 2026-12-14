@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>華語語法教學工具集</title>
+  <style>
+    :root {
+      --ink: #1f2937;
+      --muted: #64748b;
+      --line: #dde5ef;
+      --blue: #315ee8;
+      --blue-dark: #1d3b8f;
+      --bg: #f4f7fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, #eaf0ff 0, transparent 34rem),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    }
+    .shell { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    header {
+      margin-top: 28px;
+      padding: 48px 44px;
+      border-radius: 24px;
+      color: white;
+      background: linear-gradient(135deg, #172b63, #315ee8);
+      box-shadow: 0 18px 45px rgba(49, 94, 232, .18);
+    }
+    .eyebrow { font-size: 12px; letter-spacing: .16em; opacity: .78; font-weight: 800; }
+    h1 { margin: 10px 0 12px; font-size: clamp(30px, 5vw, 48px); }
+    header p { max-width: 680px; margin: 0; line-height: 1.8; color: #e8edff; }
+    main { padding: 24px 0 48px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      display: flex;
+      min-height: 230px;
+      flex-direction: column;
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: white;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 8px 24px rgba(36, 54, 91, .07);
+      transition: .18s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: #aab9ec; box-shadow: 0 14px 34px rgba(36, 54, 91, .12); }
+    .icon {
+      display: grid;
+      width: 48px;
+      height: 48px;
+      place-items: center;
+      border-radius: 14px;
+      background: #edf2ff;
+      font-size: 24px;
+    }
+    .card h2 { margin: 18px 0 8px; font-size: 20px; }
+    .card p { flex: 1; margin: 0; color: var(--muted); line-height: 1.75; }
+    .link {
+      margin-top: 18px;
+      color: var(--blue-dark);
+      font-weight: 800;
+    }
+    footer { padding: 10px 0 28px; text-align: center; color: #8a97a8; font-size: 13px; }
+    @media (max-width: 620px) { header { padding: 34px 24px; } .shell { width: min(100% - 22px, 1120px); } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="eyebrow">MANDARIN GRAMMAR TOOLKIT</div>
+      <h1>華語語法教學工具集</h1>
+      <p>選擇你需要的工具，快速產生教學說明、媒體建議與可供 AI 生圖或生影片使用的 Prompt。</p>
+    </header>
+
+    <main>
+      <div class="grid">
+        <a class="card" href="華語語法點教學素材生成器.html">
+          <div class="icon">📘</div>
+          <h2>教學素材生成器</h2>
+          <p>輸入語法點、例句與教學重點，整理語法說明並建議圖片或影片素材。</p>
+          <div class="link">開始使用 →</div>
+        </a>
+
+        <a class="card" href="華語語法點教學素材生成器%20(1).html">
+          <div class="icon">✏️</div>
+          <h2>教學素材生成器（備用版）</h2>
+          <p>另一個完整版本的華語語法素材與 Prompt 生成工具。</p>
+          <div class="link">開啟工具 →</div>
+        </a>
+
+        <a class="card" href="華語語法點_AI_示意圖生成器.html">
+          <div class="icon">🎨</div>
+          <h2>AI 示意圖生成器</h2>
+          <p>分析例句適合的視覺媒材，產生圖片與影片的 AI 生成提示詞。</p>
+          <div class="link">產生示意圖 →</div>
+        </a>
+      </div>
+    </main>
+
+    <footer>華語語法教學專案 · Final Exam</footer>
+  </div>
+</body>
+</html>
